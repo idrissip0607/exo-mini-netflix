@@ -28,10 +28,10 @@ export const SubmitSignUp = async (formInput: userType) => {
     const req = await axios.put(
       `${process.env.DATABASE_URL}/user-profil/${user?.uid}.json?auth=${token}`,
       {
-         uid: user.uid,
-         email: user.email,
-         nom: formInput.nom, // On sauvegarde aussi le nom saisi
-         createdAt: new Date().toISOString()
+        uid: user.uid,
+        email: user.email,
+        nom: formInput.nom, // On sauvegarde aussi le nom saisi
+        createdAt: new Date().toISOString(),
       },
     );
 
